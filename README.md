@@ -1,1 +1,14 @@
 # Chrome-extension-for-time-tracking-and-productivity-analytics-
+
+COMPANY : CODTECH IT SOLUTIONS
+
+NAME : ASHWINI S
+
+INTERN ID : CTISAK58
+
+DOMAIN : FULL STACK WEB DEVELOPMENT
+
+DURATION : 4 WEEKS
+
+MENTOR : NEELA SANTOSH
+
